@@ -1,0 +1,1 @@
+export const DEPARTMENTS = ['Computer Science', 'Mathematics', 'Physics', 'Chemistry', 'Biology', 'History', 'Literature', 'Art', 'Music', 'Economics']
